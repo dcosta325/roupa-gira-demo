@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proposta Roupa Gira &amp; (O)Usada</title>
+<meta name="claude:search" content="Proposta de site para uma loja de roupa em segunda mão no Porto. Mostra o que há na loja, se está aberta agora, horário, morada e contacto, e deixa montar conjuntos com peças ilustradas. Visual de cartaz em cor-de-rosa, vermelho, amarelo e azul, com um charriot de roupa.">
+<meta name="description" content="Roupa e calçado em segunda mão no centro do Porto, para mulher, homem, criança e bebé. Rua Dr. Alves da Veiga 47. Segunda a sexta.">
+<!-- Demonstração: retirar esta linha quando o site for oficial -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff8dc0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23f0391f'/%3E%3Cg fill='%232b0b3f'%3E%3Ccircle cx='37' cy='37' r='8'/%3E%3Ccircle cx='63' cy='37' r='8'/%3E%3Ccircle cx='37' cy='63' r='8'/%3E%3Ccircle cx='63' cy='63' r='8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ClothingStore","name":"Roupa Gira & (O)Usada","telephone":"+351919267120","currenciesAccepted":"EUR","paymentAccepted":"Cash","address":{"@type":"PostalAddress","streetAddress":"R. Dr. Alves da Veiga 47","postalCode":"4000-073","addressLocality":"Porto","addressCountry":"PT"},"geo":{"@type":"GeoCoordinates","latitude":41.14813,"longitude":-8.602148},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:30","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"18:30"}]}
+</script>
+<style>
+:root{
+  color-scheme:light;
+  --pink:#ff8dc0; --plum:#2b0b3f; --red:#f0391f; --yellow:#ffcb1f; --blue:#2b47d9; --white:#fff7fb;
+  --show:"Bowlby One","Arial Black",sans-serif;
+  --text:"Familjen Grotesk","Trebuchet MS",sans-serif;
+  --gutter:max(5vw,16px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--pink);color:var(--plum);font:17px/1.5 var(--text);overflow-x:clip}
+h1,h2,h3,p,dl,dd,blockquote,figure{margin:0}
+h1,h2,h3{font-family:var(--show);font-weight:400;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,60px)}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:9;background:var(--white);padding:12px 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:2px solid var(--plum);border-radius:99px;background:none;color:var(--plum);font:700 17px/1.1 var(--text);text-decoration:none;cursor:pointer}
+.btn.full{background:var(--plum);color:var(--white)}
+.btn:hover{background:var(--yellow);border-color:var(--plum);color:var(--plum)}
+
+/* Faixa de proposta: retirar quando o site for oficial */
+.draft{background:var(--plum);color:var(--white);text-align:center;font-size:14px;padding:7px 16px}
+
+/* Cartaz de abertura */
+.hero{min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--gutter)}
+.top nav{display:flex;gap:clamp(12px,2.4vw,32px)}
+.top a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+h1{padding:0 var(--gutter);font-size:min(13.4vw,25svh,230px);line-height:.92;letter-spacing:-.025em;white-space:nowrap}
+h1 span{display:block}
+h1 svg{display:inline-block;width:.8em;height:.8em;vertical-align:-.06em;margin:0 .01em}
+.pitch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px;padding:clamp(16px,2.6vh,30px) var(--gutter)}
+.pitch b{display:block}
+.pitch p{font-size:clamp(18px,1.7vw,23px);line-height:1.35;max-width:31em;font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.rail{position:relative;flex:1;min-height:300px;margin-top:6px}
+.rail::before{content:"";position:absolute;inset:14px 0 auto;height:12px;background:var(--plum)}
+.rail ul{position:absolute;inset:0;display:flex;justify-content:center;margin:0;padding:0;list-style:none}
+.rail li{flex:0 0 auto;width:clamp(190px,19vw,300px);margin:0 clamp(-22px,-1.4vw,-10px)}
+.rail svg{width:100%;height:auto;overflow:visible}
+
+/* O que há */
+.kinds{background:var(--white)}
+.kinds header{padding:clamp(48px,7vw,96px) var(--gutter) clamp(24px,3vw,40px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.kinds header p{max-width:34em}
+.cols{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.cols li{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:22px 16px 26px;min-height:clamp(300px,34vw,470px)}
+.cols h3{font-size:clamp(18px,1.75vw,27px)}
+.cols svg{width:100%;height:clamp(180px,22vw,310px)}
+
+/* Conjuntos */
+.mix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--blue);color:var(--white)}
+.mix .say{padding:clamp(48px,7vw,104px) var(--gutter);align-self:center}
+.mix .say>p{margin:18px 0 28px;max-width:30em;font-size:19px}
+.mix fieldset{border:0;margin:0;padding:0;display:grid;gap:10px;max-width:430px}
+.mix legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;text-align:center;border:2px solid var(--white);border-radius:99px}
+.row button{height:52px;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center;border-radius:99px}
+.row button:hover{background:var(--yellow);color:var(--plum)}
+.row output{font-weight:700}
+.mix .btn{margin-top:18px;background:var(--yellow);border-color:var(--yellow)}
+.mix .btn:hover{background:var(--white);border-color:var(--white)}
+.mix small{display:block;margin-top:18px;font-size:14px}
+.mix :focus-visible{outline-color:var(--yellow)}
+.stage{background:var(--yellow);display:grid;place-items:center;padding:36px 16px}
+.stage svg{width:auto;max-width:100%;height:clamp(440px,48vw,660px)}
+
+/* Opinião */
+.said{background:var(--red);color:var(--plum);padding:clamp(52px,8vw,120px) var(--gutter);display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:36px 64px;align-items:end}
+.said blockquote{font:400 clamp(30px,4.7vw,66px)/1.06 var(--show);text-wrap:balance}
+.said figcaption{margin-top:20px;font-weight:700}
+.said .score b{display:block;font:400 clamp(72px,10vw,150px)/.9 var(--show)}
+.said .score{font-weight:700}
+
+/* Visita */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--pink)}
+.door{background:var(--yellow);display:grid;place-items:end center;padding:36px 16px 0}
+.door svg{width:min(100%,560px);height:auto}
+.info{padding:clamp(48px,7vw,96px) var(--gutter)}
+.now{margin:18px 0 0;font-size:21px;font-weight:700}
+.info dl{margin:26px 0;border-top:2px solid var(--plum)}
+.info dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:15px 0;border-bottom:2px solid var(--plum)}
+.info dt{font-weight:700}
+footer{background:var(--plum);color:var(--white);padding:36px var(--gutter);display:flex;flex-wrap:wrap;gap:14px 48px;justify-content:space-between;font-size:15px}
+footer p{max-width:46em}
+
+@media(max-width:900px){
+  .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cols li{min-height:300px}
+  .kinds header,.mix,.said,.visit{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+  .top nav a:not(:last-child){display:none}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols li{min-height:270px;padding:18px 14px}
+  .cols h3{font-size:19px}
+  .acts,.acts .btn{width:100%}
+  .rail li{width:180px}
+  .info dl div{grid-template-columns:minmax(0,1fr);gap:0}
+}
+a[href^="tel"]{white-space:nowrap}
+/* Ecrãs ao alto: o charriot acaba onde acaba a roupa */
+@media(orientation:portrait){
+  .hero{min-height:0}
+  .rail{flex:none;height:clamp(300px,50vw,480px)}
+  .rail li{width:clamp(215px,36vw,345px)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#loja">Saltar para o conteúdo</a>
+
+<!-- Ilustrações. --a é a cor principal da peça, --b a segunda cor -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <clipPath id="cTee"><path d="M72 52Q100 76 128 52L160 62 194 112 165 132 152 116V236Q100 242 48 236V116L35 132 6 112 40 62Z"/></clipPath>
+  <clipPath id="cDress"><path d="M72 50H84Q100 90 116 50H128Q130 80 142 98L133 138Q160 200 178 266Q100 286 22 266Q40 200 67 138L58 98Q70 80 72 50Z"/></clipPath>
+  <clipPath id="cJack"><path d="M70 50 100 64 130 50 161 62Q180 120 186 192L157 198 151 136V214H49V136L43 198 14 192Q20 120 39 62Z"/></clipPath>
+  <clipPath id="cCoat"><path d="M70 50 100 66 130 50 162 64Q180 130 184 200L157 206 152 146 164 274H36L48 146 43 206 16 200Q20 130 38 64Z"/></clipPath>
+  <clipPath id="cTrou"><path d="M52 8H148Q160 120 168 270H112L100 92 88 270H32Q40 120 52 8Z"/></clipPath>
+  <clipPath id="cSkirt"><path d="M62 8H138Q172 90 186 168Q100 192 14 168Q28 90 62 8Z"/></clipPath>
+  <clipPath id="cShort"><path d="M52 8H148L170 128 108 134 100 84 92 134 30 128Z"/></clipPath>
+
+  <symbol id="hanger" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)" fill="none" stroke="#2b0b3f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 44V30Q100 24 106 20A12 12 0 1 0 88 10"/><path d="M100 44 40 74H160Z"/></g></symbol>
+  <symbol id="tee" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)" ><g clip-path="url(#cTee)"><path fill="var(--a)" d="M0 40H200V250H0Z"/><path stroke="var(--b)" stroke-width="13" d="M0 92H200M0 120H200M0 148H200M0 176H200M0 204H200M0 232H200"/><path fill="#2b0b3f" opacity=".16" d="M132 40H200V250H118Q140 150 132 40Z"/></g><path fill="none" stroke="var(--b)" stroke-width="7" d="M72 52Q100 76 128 52"/></g></symbol>
+  <symbol id="shirt" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)"><g clip-path="url(#cTee)"><path fill="var(--a)" d="M0 40H200V250H0Z"/><g fill="none" stroke="var(--b)" stroke-width="15" stroke-linecap="round" stroke-dasharray="0 18.85"><circle cx="70" cy="104" r="12"/><circle cx="132" cy="92" r="12"/><circle cx="80" cy="168" r="12"/><circle cx="134" cy="158" r="12"/><circle cx="66" cy="224" r="12"/><circle cx="130" cy="220" r="12"/><circle cx="30" cy="98" r="12"/><circle cx="172" cy="102" r="12"/></g><path fill="#2b0b3f" opacity=".16" d="M134 40H200V250H120Q142 150 134 40Z"/><path stroke="#2b0b3f" stroke-width="2.5" d="M100 74V244"/></g><path fill="var(--b)" d="M72 50 100 76 82 94 62 58ZM128 50 100 76 118 94 138 58Z"/><g fill="#2b0b3f"><circle cx="106" cy="112" r="3.5"/><circle cx="106" cy="146" r="3.5"/><circle cx="106" cy="180" r="3.5"/><circle cx="106" cy="214" r="3.5"/></g></g></symbol>
+  <symbol id="dress" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)"><g clip-path="url(#cDress)"><path fill="var(--a)" d="M0 40H200V290H0Z"/><g stroke="var(--b)" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 30"><path d="M8 82H200M22 106H200M8 130H200M22 154H200M8 178H200M22 202H200M8 226H200M22 250H200M8 274H200"/></g><path fill="#2b0b3f" opacity=".16" d="M122 40H200V290H138Q134 200 112 138Q126 90 122 40Z"/></g><path stroke="#2b0b3f" stroke-width="7" d="M66 138H134"/></g></symbol>
+  <symbol id="jacket" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)"><g clip-path="url(#cJack)"><path fill="var(--a)" d="M0 40H200V220H0Z"/><path fill="#2b0b3f" opacity=".2" d="M134 40H200V220H128Q142 130 134 40Z"/><g fill="none" stroke="var(--b)" stroke-width="2.5" stroke-dasharray="6 4"><path d="M44 98H92M108 98H156M66 98 74 200M134 98 126 200M49 200H151M92 70V214M110 70V214"/><path d="M58 104H86V122L72 130 58 122ZM114 104H142V122L128 130 114 122Z"/></g><path stroke="#2b0b3f" stroke-width="2.5" d="M100 64V214"/></g><path fill="var(--a)" stroke="var(--b)" stroke-width="2.5" d="M70 48 100 68 80 90 58 56ZM130 48 100 68 120 90 142 56Z"/><g fill="var(--b)"><circle cx="104" cy="96" r="4"/><circle cx="104" cy="126" r="4"/><circle cx="104" cy="156" r="4"/><circle cx="104" cy="186" r="4"/></g></g></symbol>
+  <symbol id="coat" viewBox="0 0 200 290" overflow="visible"><g transform="translate(0 8)"><g clip-path="url(#cCoat)"><path fill="var(--a)" d="M0 40H200V280H0Z"/><path fill="#2b0b3f" opacity=".18" d="M136 40H200V280H132Q146 150 136 40Z"/><path stroke="#2b0b3f" stroke-width="2.5" d="M92 122V280"/><path stroke="var(--b)" stroke-width="13" d="M46 158H154"/></g><path fill="var(--b)" d="M70 48 100 122 78 112 72 94 58 90 60 56ZM130 48 100 122 122 112 128 94 142 90 140 56Z"/><path fill="none" stroke="#2b0b3f" stroke-width="3" d="M58 204H82M118 204H142M92 150H112V167H92Z"/><g fill="#2b0b3f"><circle cx="104" cy="138" r="4.5"/><circle cx="104" cy="190" r="4.5"/><circle cx="104" cy="222" r="4.5"/></g></g></symbol>
+  <symbol id="trousers" viewBox="0 0 200 280" overflow="visible"><g clip-path="url(#cTrou)"><path fill="var(--a)" d="M0 0H200V280H0Z"/><path fill="#2b0b3f" opacity=".17" d="M128 0H200V280H146ZM66 280 92 80 100 92 88 280Z"/><path fill="var(--b)" d="M0 254H200V280H0ZM0 0H200V20H0Z"/></g><path fill="none" stroke="var(--b)" stroke-width="3" d="M100 20V78M54 46Q72 46 76 20M146 46Q128 46 124 20"/></symbol>
+  <symbol id="skirt" viewBox="0 0 200 280" overflow="visible"><g clip-path="url(#cSkirt)"><path fill="var(--a)" d="M0 0H200V200H0Z"/><path stroke="var(--b)" stroke-width="9" d="M0 58H200M0 98H200M0 138H200M36 200 72 0M82 200 92 0M128 200 112 0M170 200 132 0"/><path fill="#2b0b3f" opacity=".17" d="M118 0H200V200H138Z"/><path fill="#2b0b3f" d="M0 0H200V20H0Z"/></g></symbol>
+  <symbol id="shorts" viewBox="0 0 200 280" overflow="visible"><g clip-path="url(#cShort)"><path fill="var(--a)" d="M0 0H200V140H0Z"/><path fill="var(--b)" d="M0 0H200V20H0ZM36 20 56 20 46 140H20ZM144 20H164L180 140H154Z"/><path fill="#2b0b3f" opacity=".17" d="M128 0H200V140H140Z"/></g><path stroke="#2b0b3f" stroke-width="3" d="M100 20V84"/></symbol>
+  <symbol id="sneaker" viewBox="0 0 200 90" overflow="visible"><g id="snk"><path fill="var(--a)" d="M6 66V22Q18 30 32 16L58 40Q88 44 92 66Z"/><path fill="var(--b)" d="M64 43Q90 46 92 66H72Q72 52 64 43ZM6 66V44H22V66Z"/><path fill="none" stroke="#fff7fb" stroke-width="3.5" stroke-linecap="round" d="M37 30 30 38M45 37 38 45M53 43 46 51"/><path fill="#fff7fb" stroke="#2b0b3f" stroke-width="3" d="M4 65H94Q95 78 86 78H10Q4 76 4 65Z"/></g><use href="#snk" x="102"/></symbol>
+  <symbol id="boot" viewBox="0 0 200 90" overflow="visible"><g id="bt"><path fill="var(--a)" d="M10 68V-14H46V34Q86 40 90 68Z"/><path fill="var(--b)" d="M32-14H46V34L34 34ZM8-18H48V-6H8Z"/><path fill="#2b0b3f" d="M8 66H92V76H36V72L30 82H8Z"/></g><use href="#bt" x="102"/></symbol>
+  <symbol id="heel" viewBox="0 0 200 90" overflow="visible"><g id="hl"><path fill="var(--a)" d="M8 28Q22 24 30 38Q46 62 72 58Q92 62 94 76H62Q38 74 22 50L18 78H10Z"/><circle fill="var(--b)" cx="76" cy="62" r="8"/><path fill="none" stroke="var(--a)" stroke-width="5" d="M12 32Q30 12 42 46"/></g><use href="#hl" x="102"/></symbol>
+  <symbol id="bag" viewBox="0 0 200 220"><path fill="none" stroke="#2b0b3f" stroke-width="9" d="M62 92Q62 16 100 16T138 92"/><path fill="var(--a)" d="M28 80H172L188 202Q100 216 12 202Z"/><path fill="#2b0b3f" opacity=".17" d="M136 80H172L188 202Q166 206 146 207Z"/><path fill="var(--b)" d="M28 80H172L176 112Q100 160 24 112Z"/><circle cx="100" cy="134" r="11" fill="#2b0b3f"/></symbol>
+  <symbol id="vase" viewBox="0 0 200 260"><g fill="none" stroke="#2b0b3f" stroke-width="6"><path d="M100 160Q92 100 62 66M100 160V46M102 160Q112 110 146 78"/></g><g fill="none" stroke-width="24" stroke-linecap="round" stroke-dasharray="0 25.13"><circle cx="58" cy="60" r="20" stroke="var(--b)"/><circle cx="104" cy="38" r="20" stroke="#fff7fb"/><circle cx="148" cy="76" r="20" stroke="var(--b)"/></g><g fill="#ffcb1f"><circle cx="58" cy="60" r="11"/><circle cx="104" cy="38" r="11"/><circle cx="148" cy="76" r="11"/></g><path fill="var(--a)" d="M74 132H126Q124 154 144 180Q160 222 132 250H68Q40 222 56 180Q76 154 74 132Z"/><path fill="#2b0b3f" opacity=".17" d="M112 132H126Q124 154 144 180Q160 222 132 250H108Q134 200 112 132Z"/><path stroke="#fff7fb" stroke-width="8" d="M52 196H148M52 214H148"/></symbol>
+  <symbol id="baby" viewBox="0 0 200 230"><path fill="var(--a)" d="M70 20Q100 44 130 20L158 30 184 74 158 90 146 78V146L152 206H112L100 168 88 206H48L54 146V78L42 90 16 74 42 30Z"/><path fill="#2b0b3f" opacity=".16" d="M130 20 158 30 184 74 158 90 146 78V146L152 206H126Q138 110 130 20Z"/><path fill="none" stroke="var(--b)" stroke-width="8" d="M70 20Q100 44 130 20M50 202H88M112 202H150"/><path fill="var(--b)" d="M100 122Q66 100 78 80Q92 68 100 84Q108 68 122 80Q134 100 100 122Z"/></symbol>
+</defs>
+</svg>
+
+<div class="hero">
+  <p class="draft">Proposta de site. Ainda não é o site oficial da loja.</p>
+  <header class="top">
+    <a href="tel:+351919267120">919 267 120</a>
+    <nav aria-label="Principal"><a href="#loja">O que há</a><a href="#conjuntos">Conjuntos</a><a href="#visita">Horário e morada</a></nav>
+  </header>
+  <h1 aria-label="Roupa Gira &amp; (O)Usada"><span aria-hidden="true">Roupa Gira</span><span aria-hidden="true">&amp; (<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="#f0391f"/><path d="M50 1A49 49 0 0 1 50 99A60 60 0 0 0 50 1Z" fill="#2b0b3f" opacity=".16"/><circle cx="50" cy="50" r="34" fill="none" stroke="#2b0b3f" stroke-width="4"/><path d="M38 38 62 62M62 38 38 62" stroke="#ffcb1f" stroke-width="6"/><g fill="#2b0b3f"><circle cx="37" cy="37" r="7"/><circle cx="63" cy="37" r="7"/><circle cx="37" cy="63" r="7"/><circle cx="63" cy="63" r="7"/></g></svg>)Usada</span></h1>
+  <div class="pitch">
+    <p>Roupa e calçado em segunda mão no centro do Porto. Muita variedade, sempre ao melhor preço. <b id="nowTop"></b></p>
+    <div class="acts">
+      <a class="btn full" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roupa+Gira+%26+%28O%29Usada&amp;destination_place_id=ChIJu0NtarFlJA0R2kHP3i7PUlI" target="_blank" rel="noopener">Ver o caminho</a>
+      <a class="btn" href="tel:+351919267120">Ligar para a loja</a>
+    </div>
+  </div>
+  <div class="rail" aria-hidden="true"><ul id="rail"></ul></div>
+</div>
+
+<main>
+<section class="kinds" id="loja">
+  <header>
+    <h2>Há para a família toda, e para a casa</h2>
+    <p>Roupa e calçado de mulher, homem, criança e bebé. Também há acessórios e artigos de lar para descobrir enquanto cá estás.</p>
+  </header>
+  <ul class="cols" id="cols"></ul>
+</section>
+
+<section class="mix" id="conjuntos">
+  <div class="say">
+    <h2>Mistura sem medo</h2>
+    <p>Riscas com flores, ganga com bolinhas. Em segunda mão, experimentar custa pouco. Começa aqui e acaba na loja.</p>
+    <fieldset id="rows"><legend>Escolhe as peças do conjunto</legend></fieldset>
+    <button class="btn" id="shuffle" type="button">Baralhar tudo</button>
+    <small>As peças são ilustrações. As verdadeiras estão na loja.</small>
+  </div>
+  <div class="stage"><svg id="outfit" viewBox="0 0 300 600" role="img" aria-label="Conjunto escolhido"></svg></div>
+</section>
+
+<section class="said" aria-label="Opiniões de clientes">
+  <figure>
+    <blockquote>«Local muito descontraído, com roupa super gira e muito, muito barata!»</blockquote>
+    <figcaption>Maria José M., crítica no Google</figcaption>
+  </figure>
+  <p class="score"><b>4,6</b>em 5 no Google, com 29 críticas (dezembro de 2026)</p>
+</section>
+
+<section class="visit" id="visita">
+  <div class="door">
+    <svg viewBox="0 0 470 560" role="img" aria-labelledby="doorT">
+      <title id="doorT">Ilustração da porta de ferro da loja, com um ramo de flores</title>
+      <path fill="#2b0b3f" d="M20 20H450V560H20Z"/>
+      <path fill="#ff8dc0" d="M40 40H430V540H40Z"/>
+      <g id="inside"></g>
+      <path fill="none" stroke="#2b0b3f" stroke-width="9" d="M40 130H430M40 420H430M88 40V540M137 40V540M186 40V540M284 40V540M333 40V540M382 40V540"/>
+      <path stroke="#2b0b3f" stroke-width="20" d="M235 40V560"/>
+      <path fill="none" stroke="#2b0b3f" stroke-width="4" d="M94 236 150 180 206 236"/>
+      <path fill="#fff7fb" stroke="#2b0b3f" stroke-width="5" d="M62 236H218V306H62Z"/>
+      <text id="sign" x="140" y="281" text-anchor="middle" font-family="Bowlby One,Arial Black,sans-serif" font-size="27" fill="#2b0b3f">Olá</text>
+      <svg x="256" y="312" width="180" height="234" style="--a:#f0391f;--b:#2b47d9"><use href="#vase"/></svg>
+      <path fill="#2b0b3f" d="M0 540H470V560H0Z"/>
+    </svg>
+  </div>
+  <div class="info">
+    <h2>Rua Dr. Alves da Veiga, 47</h2>
+    <p class="now" id="now" role="status"></p>
+    <dl>
+      <div><dt>Segunda a sexta</dt><dd>10:30 às 13:00<br>15:00 às 18:30</dd></div>
+      <div><dt>Fim de semana</dt><dd>Fechado</dd></div>
+      <div><dt>Pagamento</dt><dd>Só em dinheiro</dd></div>
+      <div><dt>Como chegar</dt><dd>4000-073 Porto, entre as estações de metro do Bolhão e 24 de Agosto</dd></div>
+      <div><dt>Antes de vir</dt><dd>Se vens de longe, liga primeiro para o <a href="tel:+351919267120">919 267 120</a>.</dd></div>
+    </dl>
+    <div class="acts">
+      <a class="btn full" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roupa+Gira+%26+%28O%29Usada&amp;destination_place_id=ChIJu0NtarFlJA0R2kHP3i7PUlI" target="_blank" rel="noopener">Ver o caminho</a>
+      <a class="btn" href="tel:+351919267120">Ligar para a loja</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Roupa Gira &amp; (O)Usada, Porto</p>
+  <p>Proposta de site para demonstração. Ainda não é o site oficial da loja. As imagens são ilustrações.</p>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const C={pink:'#ff8dc0',red:'#f0391f',yellow:'#ffcb1f',blue:'#2b47d9',white:'#fff7fb',plum:'#5b2a86'};
+const css=(a,b)=>`--a:${C[a]};--b:${C[b]}`;
+
+/* Charriot da abertura */
+$('rail').innerHTML=[['shirt','blue','yellow'],['coat','yellow','red'],['tee','white','red'],['dress','red','white'],['jacket','blue','yellow'],['shirt','yellow','blue'],['coat','plum','yellow'],['tee','yellow','plum'],['dress','blue','pink']]
+  .map(([g,a,b])=>`<li><svg viewBox="0 0 200 290" style="${css(a,b)}"><use href="#hanger"/><use href="#${g}"/></svg></li>`).join('');
+
+/* Secções da loja */
+$('cols').innerHTML=[['Mulher','dress','red','white','pink','20 50 160 240'],['Homem','jacket','blue','yellow','yellow','10 50 180 180'],['Criança e bebé','baby','yellow','red','blue','0 0 200 230'],['Calçado','sneaker','blue','yellow','red','0 -20 200 120'],['Acessórios','bag','red','yellow','white','0 0 200 220'],['Artigos de lar','vase','blue','red','pink','20 0 160 260']]
+  .map(([n,g,a,b,bg,v])=>{const [x,y,w,h]=v.split(' ');
+    const full={dress:[200,290],jacket:[200,290],baby:[200,230],sneaker:[200,90],bag:[200,220],vase:[200,260]}[g];
+    return `<li style="background:${C[bg]};color:${bg==='blue'?C.white:'#2b0b3f'}"><h3>${n}</h3><svg viewBox="${x} ${y} ${w} ${h}" style="${css(a,b)}" aria-hidden="true"><use href="#${g}" width="${full[0]}" height="${full[1]}"/></svg></li>`}).join('');
+
+/* Interior da montra */
+$('inside').innerHTML=[['coat','yellow','red',36],['dress','blue','white',128],['tee','red','white',216],['shirt','yellow','blue',306]]
+  .map(([g,a,b,x])=>`<svg x="${x}" y="142" width="130" height="189" viewBox="0 0 200 290" style="${css(a,b)}"><use href="#hanger"/><use href="#${g}"/></svg>`).join('');
+
+/* Conjuntos: [nome, desenho, cor, segunda cor] */
+const parts=[
+  ['Parte de cima',[['T-shirt às riscas','tee','white','red'],['Camisa às flores','shirt','pink','blue'],['Blusão de ganga','jacket','blue','white'],['Camisa de verão','shirt','red','white'],['Camisola bicolor','tee','plum','pink']]],
+  ['Parte de baixo',[['Saia aos quadrados','skirt','red','pink'],['Calças azuis','trousers','blue','white'],['Calções','shorts','pink','plum'],['Calças vermelhas','trousers','red','pink'],['Saia roxa','skirt','plum','white']]],
+  ['Calçado',[['Ténis','sneaker','red','blue'],['Botas','boot','plum','pink'],['Sapatos de salto','heel','blue','pink'],['Ténis cor-de-rosa','sneaker','pink','plum']]]];
+let pick=[1,1,0];
+const len={trousers:270,skirt:180,shorts:134};
+const arrow=d=>`<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d<0?'M13 3 6 10l7 7':'M7 3l7 7-7 7'}"/></svg>`;
+$('rows').insertAdjacentHTML('beforeend',parts.map(([n],i)=>`<div class="row"><button type="button" data-i="${i}" data-d="-1" aria-label="${n}: anterior">${arrow(-1)}</button><output id="out${i}"></output><button type="button" data-i="${i}" data-d="1" aria-label="${n}: seguinte">${arrow(1)}</button></div>`).join(''));
+const draw=()=>{
+  const [t,b,s]=pick.map((p,i)=>parts[i][1][p]);
+  const wY=206, sY=wY+len[b[1]]+(s[1]==='boot'?34:16);
+  const total=sY+90, off=(600-total)/2;
+  const put=(p,x,y,w,h)=>`<svg x="${x}" y="${y+off}" width="${w}" height="${h}" overflow="visible" style="${css(p[2],p[3])}"><use href="#${p[1]}" width="${w}" height="${h}"/></svg>`;
+  $('outfit').innerHTML=put(b,50,wY,200,280)+put(t,50,-24,200,290)+put(s,50,sY,200,90);
+  $('outfit').setAttribute('aria-label','Conjunto: '+[t,b,s].map(p=>p[0].toLowerCase()).join(', '));
+  [t,b,s].forEach((p,i)=>$('out'+i).textContent=p[0]);
+};
+$('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,n=parts[i][1].length;pick[i]=(pick[i]+ +b.dataset.d+n)%n;draw()});
+$('shuffle').addEventListener('click',()=>{pick=pick.map((p,i)=>{const n=parts[i][1].length;return (p+1+Math.floor(Math.random()*(n-1)))%n});draw()});
+draw();
+
+/* Aberto ou fechado, sempre pela hora do Porto. Para mudar o horário, muda aqui, na lista da página e no bloco ld+json. */
+const HOURS={1:[[630,780],[900,1110]]};[2,3,4,5].forEach(d=>HOURS[d]=HOURS[1]);HOURS[0]=HOURS[6]=[];
+const DAYS=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+const FIXED=['1-1','4-25','5-1','6-10','6-24','8-15','10-5','11-1','12-1','12-8','12-25'];
+const easter=y=>{const a=y%19,b=y/100|0,c=y%100,d=b>>2,e=b%4,f=(b+8)/25|0,g=(b-f+1)/3|0,h=(19*a+b-d-g+15)%30,i=c>>2,k=c%4,l=(32+2*e+2*i-h-k)%7,m=(a+11*h+22*l)/451|0,n=h+l-7*m+114;return Date.UTC(y,(n/31|0)-1,n%31+1)};
+const holiday=d=>{const e=easter(d.getUTCFullYear()),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());return FIXED.includes((d.getUTCMonth()+1)+'-'+d.getUTCDate())||[-2,0,60].some(n=>e+n*864e5===t)};
+const hm=m=>(m/60|0)+':'+String(m%60).padStart(2,'0');
+const status=(now=new Date())=>{
+  const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(now).map(x=>[x.type,+x.value]));
+  const day=new Date(Date.UTC(p.year,p.month-1,p.day)),min=p.hour*60+p.minute;
+  const slots=d=>holiday(d)?[]:HOURS[d.getUTCDay()];
+  const cur=slots(day).find(([a,b])=>min>=a&&min<b);
+  if(cur)return ['Aberto',`Aberto agora, até às ${hm(cur[1])}.`];
+  const later=slots(day).find(([a])=>a>min);
+  if(later)return ['Fechado',`Fechado agora. Abre hoje às ${hm(later[0])}.`];
+  for(let i=1;i<9;i++){const d=new Date(+day+i*864e5),s=slots(d);if(s.length)return ['Fechado',`${holiday(day)?'Hoje é feriado':'Fechado agora'}. Abre ${i===1?'amanhã':DAYS[d.getUTCDay()]} às ${hm(s[0][0])}.`]}
+};
+const tick=()=>{const [s,t]=status();$('sign').textContent=s;if($('now').textContent!==t)$('now').textContent=$('nowTop').textContent=t};
+tick();setInterval(tick,30000);
+window.shopStatus=status;
+}
+</script>
+</body>
+</html>
